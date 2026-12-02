@@ -1,5 +1,15 @@
 # AutoApply Local
 
+## Read before any task
+Every chat and session reads these before it edits a file or asks the repo owner; the
+orchestrator's hook refuses those until they are open. A rule that answers a question decides it:
+apply it and name it.
+- `CLAUDE.md` (this file)
+- `AGENTS.md`
+- `README.md` (search it for the task's topic)
+
+## Product
+
 Read AGENTS.md for this standalone product's scope and safety invariants.
 Use the source launcher or installed module for initial bootstrap and the generated
 runtime's `python autoapply-local.py` launcher for workflows. All candidates begin
